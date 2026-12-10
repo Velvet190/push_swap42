@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/10 15:24:26 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/10 16:31:37 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,5 +18,9 @@ typedef struct s_node
 	int				value;
 	struct s_node	*next;
 }					t_node;
+
+void	sa(t_node **stack);
+void	ra(t_node **stack);
+void	rra(t_node **stack);
 
 #endif
