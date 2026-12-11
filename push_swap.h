@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/11 16:36:42 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/11 18:24:43 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,6 +24,7 @@ void				rotate(t_node **stack);
 void				reverse_rotate(t_node **stack);
 void				push(t_node **stack_start, t_node **stack_goal);
 int					ft_putstr(char *str, int fd);
+int					ft_atoi(const char *nptr);
 void				sa(t_node **stack_a);
 void				ra(t_node **stack_a);
 void				rra(t_node **stack_a);
