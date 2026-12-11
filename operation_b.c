@@ -33,6 +33,12 @@ void	rrb(t_node **stack_b)
 	ft_putstr("rrb\n", 1);
 }
 
+void	pb(t_node **stack_a, t_node **stack_b)
+{
+	push(stack_a, stack_b);
+	ft_putstr("pb\n", 1);
+}
+
 /*
 void	print_stack_b(t_node *stack_b)
 {
