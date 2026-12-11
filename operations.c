@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 12:55:40 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/11 12:57:10 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/11 13:59:36 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,5 +71,22 @@ void	reverse_rotate(t_node **stack)
 	temp->next = second;
 	*stack = temp;
 	temp2->next = NULL;
+	return ;
+}
+
+void	push(t_node **stack_a, t_node **stack_b)
+{
+	t_node	*first;
+	t_node	*second;
+	t_node	*third;
+
+	if (!stack_a || !stack_b || !*stack_a || !stack_b || !(*stack_a)->next || !(*stack_b)->next)
+		return ;
+	first = *stack;
+	second = first->next;
+	third = second->next;
+	first->next = third;
+	second->next = first;
+	*stack = second;
 	return ;
 }

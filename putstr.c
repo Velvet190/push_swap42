@@ -6,11 +6,12 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 13:02:50 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/11 13:08:09 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/11 13:28:28 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <unistd.h>
 
 int	ft_putstr(char *str, int fd)
 {
@@ -19,9 +20,9 @@ int	ft_putstr(char *str, int fd)
 	i = 0;
 	if (!str || !fd)
 		return (1);
-	while (str)
+	while (str[i])
 	{
-		write(fd, str[i], 1);
+		write(fd, &str[i], 1);
 		i++;
 	}
 	return (0);
