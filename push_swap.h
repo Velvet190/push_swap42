@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/11 15:58:23 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/11 16:36:42 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,6 @@ void				rrr(t_node **stack_a, t_node **stack_b);
 void				pb(t_node **stack_a, t_node **stack_b);
 void				pa(t_node **stack_a, t_node **stack_b);
 t_node				*new_node(int value);
+void	ft_lstadd_back(t_node **lst, int value);
 
 #endif
