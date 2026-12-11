@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/07 15:34:00 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/10 16:37:40 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/11 13:18:16 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,31 +15,31 @@
 #include <stdio.h>
 #include <unistd.h>
 
-void	sb(t_node **stack)
+void	sb(t_node **stack_b)
 {
-	sa(stack);
-	return ;
+	swap(stack_b);
+	ft_putstr("sb\n", 1);
 }
 
-void	rb(t_node **stack)
+void	rb(t_node **stack_b)
 {
-	ra(stack);
-	return ;
+	rotate(stack_b);
+	ft_putstr("rb\n", 1);
 }
 
-void	rrb(t_node **stack)
+void	rrb(t_node **stack_b)
 {
-	rra(stack);
-	return ;
+	reverse_rotate(stack_b);
+	ft_putstr("rrb\n", 1);
 }
 
 /*
-void	print_stack(t_node *stack)
+void	print_stack_b(t_node *stack_b)
 {
-	while (stack)
+	while (stack_b)
 	{
-		printf("[%d] -> ", stack->value);
-		stack = stack->next;
+		printf("[%d] -> ", stack_b->value);
+		stack_b = stack_b->next;
 	}
 	printf("NULL\n");
 }
@@ -49,7 +49,7 @@ int	main(void)
 	t_node	n1;
 	t_node	n2;
 	t_node	n3;
-	t_node	*stack_b;
+	t_node	*stack_b_b;
 
 	n1.value = 5;
 	n1.next = &n2;
@@ -57,12 +57,12 @@ int	main(void)
 	n2.next = &n3;
 	n3.value = 8;
 	n3.next = NULL;
-	stack_b = &n1;
+	stack_b_b = &n1;
 	printf("Avant rb :\n");
-	print_stack(stack_b);
-	sb(&stack_b);
+	print_stack_b(stack_b_b);
+	sb(&stack_b_b);
 	printf("Apres rb :\n");
-	print_stack(stack_b);
+	print_stack_b(stack_b_b);
 	return (0);
 }
 */
